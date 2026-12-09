@@ -1,5 +1,5 @@
 
-Annulaire des étudiants de l'UNSTIM modifié
+Annulaire final de l'UNSTIM
 
 Quelques lieus utiles aux étudiants
 Nous avons:
